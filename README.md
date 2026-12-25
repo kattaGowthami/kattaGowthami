@@ -4,13 +4,20 @@
 
 By day I build backend services with Java, Spring Boot and Python. I started in AI with notebooks and image classifiers. Now I build complete applications: the agents, the backend, the website and the tests that keep them honest.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/gowthami-katta-3884a4212)
+**Let's talk about AI engineering and backend systems:** [message me on LinkedIn](https://www.linkedin.com/in/gowthami-katta-3884a4212)
 
-## What I believe
+<table>
+<tr>
+<td align="center" width="25%"><h2>76%</h2>less schema text for the model to read</td>
+<td align="center" width="25%"><h2>11</h2>AI provider adapters behind one API</td>
+<td align="center" width="25%"><h2>167</h2>automated tests across two projects</td>
+<td align="center" width="25%"><h2>2+</h2>years building software at Sify</td>
+</tr>
+</table>
 
-- **AI should suggest, and code should check.** My agents' SQL and numbers are verified before anyone relies on them.
-- **People stay in charge.** An agent can propose a data change, but a person approves it.
-- **Good systems expect failure.** When a model or provider goes down, the user should still get an answer.
+## Watch my agents answer a question
+
+<a href="https://github.com/kattaGowthami/Graph-RAG-Driven-Natural-Language-to-SQL-Analytics-Platform"><img src="assets/demo.svg" alt="Animated demo with sample data: a plain-English question becomes checked SQL and a bar chart led by Electronics at 54.5 million dollars" width="100%"></a>
 
 ## Featured projects
 
@@ -49,14 +56,11 @@ What if your app never had to care which AI provider is down? One OpenAI-compati
 </tr>
 </table>
 
-## Where I started: machine learning
+## What I believe
 
-| Project | What it does | Built with |
-|---|---|---|
-| [Respiratory illness diagnosis](https://github.com/kattaGowthami/Major_Project-4-2) | Classifies lung images as Covid-19, pneumonia, tuberculosis or normal, comparing four neural networks | TensorFlow, Flask |
-| [Bone fracture detection](https://github.com/kattaGowthami/ML-project) | Classifies an uploaded X-ray as fractured or not | CNN, SVM, Flask |
-| [Comment analysis](https://github.com/kattaGowthami/comment-analysis) | Labels YouTube comments and tweets as positive, negative or neutral | NLTK, scikit-learn |
-| [Loan prediction](https://github.com/kattaGowthami/code_clause) | Predicts loan approval from applicant data | pandas, scikit-learn |
+- **AI should suggest, and code should check.** My agents' SQL and numbers are checked before they reach the screen.
+- **People stay in charge.** An agent can propose a data change, but a person approves it.
+- **Good systems expect failure.** When a model or provider goes down, the user should still get an answer.
 
 ## Certifications
 
@@ -73,3 +77,12 @@ What if your app never had to care which AI provider is down? One OpenAI-compati
 <tr><td><b>Frontend and tools</b></td><td><img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"> <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"></td></tr>
 <tr><td><b>Cloud</b></td><td><img alt="AWS" src="https://img.shields.io/badge/AWS-C25E00?style=flat-square"> <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=flat-square"> <img alt="VMware vSphere" src="https://img.shields.io/badge/VMware%20vSphere-607078?style=flat-square"> <img alt="HPE VME" src="https://img.shields.io/badge/HPE%20VME-01A982?style=flat-square"></td></tr>
 </table>
+
+## Where I started: machine learning
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Respiratory illness diagnosis](https://github.com/kattaGowthami/Major_Project-4-2) | Classifies lung images as Covid-19, pneumonia, tuberculosis or normal, comparing four neural networks | TensorFlow, Flask |
+| [Bone fracture detection](https://github.com/kattaGowthami/ML-project) | Classifies an uploaded X-ray as fractured or not | CNN, SVM, Flask |
+| [Comment analysis](https://github.com/kattaGowthami/comment-analysis) | Labels YouTube comments and tweets as positive, negative or neutral | NLTK, scikit-learn |
+| [Loan prediction](https://github.com/kattaGowthami/code_clause) | Predicts loan approval from applicant data | pandas, scikit-learn |

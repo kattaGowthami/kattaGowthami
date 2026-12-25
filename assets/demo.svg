@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="Demo with sample data. Question: which product categories bring in the most revenue from customers in the West region? The agents find 4 of 8 tables, write SQL, check it and return a bar chart led by Electronics at 54.5 million dollars.">
+<style>
+text{font-family:"Segoe UI",-apple-system,"Helvetica Neue",Arial,sans-serif;fill:#eaf3f6}
+.m{font-family:Consolas,"SF Mono",Menlo,"DejaVu Sans Mono",monospace;font-size:16px;fill:#c9dde6}.k{fill:#ffb84d}.s{font-size:17px}.d{fill:#a9c3ce}
+.a{animation:in .5s both}.b{transform-box:fill-box;transform-origin:left;animation:g .8s both cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0}}@keyframes g{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){.a,.b{animation:none}}
+</style><rect width="1200" height="520" rx="16" fill="#0e2a38"/>
+<g class="a" style="animation-delay:.2s"><rect x="40" y="36" width="1120" height="62" rx="10" fill="#16405a"/><text x="64" y="75" font-size="22">Which product categories bring in the most revenue from customers in the West region?</text></g>
+<g class="a" style="animation-delay:1.0s"><circle cx="54" cy="138" r="13" fill="#5cc2a5"/><path d="M48 138l4 5 8-10" fill="none" stroke="#0e2a38" stroke-width="2.5"/><text x="78" y="135" class="s" font-weight="600">Find the tables</text><text x="78" y="157" font-size="15" class="d">4 of 8 needed</text></g>
+<g class="a" style="animation-delay:1.7s"><circle cx="338" cy="138" r="13" fill="#5cc2a5"/><path d="M332 138l4 5 8-10" fill="none" stroke="#0e2a38" stroke-width="2.5"/><text x="362" y="135" class="s" font-weight="600">Write the SQL</text><text x="362" y="157" font-size="15" class="d">3 joins</text></g>
+<g class="a" style="animation-delay:2.4s"><circle cx="622" cy="138" r="13" fill="#5cc2a5"/><path d="M616 138l4 5 8-10" fill="none" stroke="#0e2a38" stroke-width="2.5"/><text x="646" y="135" class="s" font-weight="600">Check it</text><text x="646" y="157" font-size="15" class="d">safe to run</text></g>
+<g class="a" style="animation-delay:3.1s"><circle cx="906" cy="138" r="13" fill="#5cc2a5"/><path d="M900 138l4 5 8-10" fill="none" stroke="#0e2a38" stroke-width="2.5"/><text x="930" y="135" class="s" font-weight="600">Explain it</text><text x="930" y="157" font-size="15" class="d">numbers checked</text></g>
+<rect x="40" y="186" width="420" height="296" rx="10" fill="#0a202b"/>
+<text x="60" y="218" class="m a" style="animation-delay:1.9s" xml:space="preserve"><tspan class="k">SELECT</tspan> p.category,</text>
+<text x="60" y="245" class="m a" style="animation-delay:2.0s" xml:space="preserve"><tspan class="k"></tspan>  SUM(il.line_total) AS revenue</text>
+<text x="60" y="272" class="m a" style="animation-delay:2.1s" xml:space="preserve"><tspan class="k">FROM</tspan> invoices i</text>
+<text x="60" y="299" class="m a" style="animation-delay:2.2s" xml:space="preserve"><tspan class="k">JOIN</tspan> invoice_lines il ON …</text>
+<text x="60" y="326" class="m a" style="animation-delay:2.3s" xml:space="preserve"><tspan class="k">JOIN</tspan> products p ON …</text>
+<text x="60" y="353" class="m a" style="animation-delay:2.4s" xml:space="preserve"><tspan class="k">JOIN</tspan> customers c ON …</text>
+<text x="60" y="380" class="m a" style="animation-delay:2.5s" xml:space="preserve"><tspan class="k">WHERE</tspan> c.region = 'West'</text>
+<text x="60" y="407" class="m a" style="animation-delay:2.6s" xml:space="preserve"><tspan class="k">  AND</tspan> i.status &lt;> 'Cancelled'</text>
+<text x="60" y="434" class="m a" style="animation-delay:2.7s" xml:space="preserve"><tspan class="k">GROUP BY</tspan> p.category</text>
+<text x="60" y="461" class="m a" style="animation-delay:2.8s" xml:space="preserve"><tspan class="k">ORDER BY</tspan> revenue DESC</text>
+<text x="500" y="204" class="s a" font-weight="600" style="animation-delay:3.2s">Revenue in the West region, $ millions (sample data)</text>
+<text x="682" y="242" text-anchor="end" font-size="16" class="d a" style="animation-delay:3.30s">Electronics</text><rect class="b" style="animation-delay:3.30s" x="696" y="224" width="380" height="25" rx="3" fill="#ffb84d"/><text x="1084" y="242" font-size="16" class="a" style="animation-delay:3.70s">54.5</text>
+<text x="682" y="279" text-anchor="end" font-size="16" class="d a" style="animation-delay:3.42s">Home &amp; Kitchen</text><rect class="b" style="animation-delay:3.42s" x="696" y="261" width="119" height="25" rx="3" fill="#5cc2a5"/><text x="823" y="279" font-size="16" class="a" style="animation-delay:3.82s">17.1</text>
+<text x="682" y="316" text-anchor="end" font-size="16" class="d a" style="animation-delay:3.54s">Automotive</text><rect class="b" style="animation-delay:3.54s" x="696" y="298" width="102" height="25" rx="3" fill="#5cc2a5"/><text x="806" y="316" font-size="16" class="a" style="animation-delay:3.94s">14.6</text>
+<text x="682" y="353" text-anchor="end" font-size="16" class="d a" style="animation-delay:3.66s">Apparel</text><rect class="b" style="animation-delay:3.66s" x="696" y="335" width="69" height="25" rx="3" fill="#5cc2a5"/><text x="773" y="353" font-size="16" class="a" style="animation-delay:4.06s">9.9</text>
+<text x="682" y="390" text-anchor="end" font-size="16" class="d a" style="animation-delay:3.78s">Industrial Supplies</text><rect class="b" style="animation-delay:3.78s" x="696" y="372" width="57" height="25" rx="3" fill="#5cc2a5"/><text x="761" y="390" font-size="16" class="a" style="animation-delay:4.18s">8.2</text>
+<text x="682" y="427" text-anchor="end" font-size="16" class="d a" style="animation-delay:3.90s">Health &amp; Personal Care</text><rect class="b" style="animation-delay:3.90s" x="696" y="409" width="19" height="25" rx="3" fill="#5cc2a5"/><text x="723" y="427" font-size="16" class="a" style="animation-delay:4.30s">2.7</text>
+<text x="682" y="464" text-anchor="end" font-size="16" class="d a" style="animation-delay:4.02s">Food &amp; Beverage</text><rect class="b" style="animation-delay:4.02s" x="696" y="446" width="10" height="25" rx="3" fill="#5cc2a5"/><text x="714" y="464" font-size="16" class="a" style="animation-delay:4.42s">1.5</text>
+</svg>
