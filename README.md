@@ -1,6 +1,6 @@
 <img src="assets/hero.svg" width="100%" alt="96 dots spell Python, Java, Data, Cloud and Agents in turn, then form the name Gowthami.">
 
-I'm **Katta Gowthami**, a Software Developer at Sify Technologies. I build backend services for a cloud management platform, and I work with LLMs, RAG and AI agents.
+I'm **Gowthami**, a Software Developer at Sify Technologies. I build backend services for a cloud management platform, and I work with LLMs, RAG and AI agents.
 
 ## Skills
 
