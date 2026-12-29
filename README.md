@@ -14,7 +14,6 @@ I'm **Gowthami**, a Software Developer at Sify Technologies. I build backend ser
 
 ## Certifications
 
-- Oracle Cloud Infrastructure 2025 Certified Generative AI Professional
 - Oracle Agentic AI Certified Foundations Associate
 - Hugging Face Agents Course
 
